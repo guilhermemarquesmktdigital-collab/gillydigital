@@ -16,7 +16,7 @@
   'use strict';
 
   var ENDPOINT = 'https://formspree.io/f/xnpajqdy';   // same Formspree form as the contact section
-  var MAIL = 'guilhermemarques.mktdigital@gmail.com';
+  var MAIL = 'contact@gillydigital.com';
   var PHONE = '(470) 557-7266';
   var AUTO_DELAY_MS = 12000;   // time trigger
   var EXIT_MIN_MS = 3000;      // earliest an exit-intent can fire
