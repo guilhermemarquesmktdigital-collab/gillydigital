@@ -1033,6 +1033,22 @@ section{
 }
 
 
+
+/* ---- Selected work (website previews) ---- */
+.work{background:var(--bg);}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1200px;margin:60px auto 0;}
+.work-card{display:block;color:inherit;text-decoration:none;background:var(--surface);border:1px solid rgba(255,255,255,.06);border-radius:16px;overflow:hidden;transition:all .35s;}
+.work-card:hover{border-color:rgba(245,197,24,.25);transform:translateY(-4px);}
+.work-shot{aspect-ratio:1440/700;overflow:hidden;background:#111;}
+.work-shot img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;transition:transform .6s cubic-bezier(.23,1,.32,1);}
+.work-card:hover .work-shot img{transform:scale(1.04);}
+.work-meta{padding:20px 22px 22px;}
+.work-name{font-family:var(--font-display);font-size:17px;font-weight:600;margin-bottom:4px;}
+.work-sub{font-size:13px;color:var(--text-dim);font-weight:300;margin-bottom:12px;}
+.work-link{font-size:12px;color:var(--gold);font-weight:500;}
+@media(max-width:900px){.work-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:600px){.work-grid{grid-template-columns:1fr;gap:18px;margin-top:40px;}}
+
 /* ---- Clients ---- */
 .clients{background:var(--bg-2);}
 /* Clients: auto-scrolling carousel (pauses on hover/touch/focus; swipe or use arrows) */
@@ -1690,6 +1706,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
     <li><a href="#about">About</a></li>
     <li><a href="#services">Services</a></li>
     <li><a href="#clients">Clients</a></li>
+    <li><a href="#work">Work</a></li>
     <li><a href="#recommendations">Recommendations</a></li>
     <li><a href="#contact" class="nav-cta">Contact</a></li>
     <li><a href="/pt" class="nav-lang" hreflang="pt-BR" lang="pt-BR" aria-label="Ver site em português">EN | <span>PT</span></a></li>
@@ -1975,7 +1992,53 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
     </div>
   </section>
 
-  <!-- ======== RECOMMENDATIONS ======== -->
+    <!-- ======== SELECTED WORK ======== -->
+  <section class="work" id="work">
+    <div style="max-width:1200px;margin:0 auto;width:100%;">
+      <div class="section-label gsap-fade">Selected work</div>
+      <h2 class="gsap-fade" style="font-family:var(--font-display);font-size:clamp(32px,4vw,48px);font-weight:700;letter-spacing:-.02em;">Websites I've <span style="color:var(--gold);">built &amp; manage</span></h2>
+      <div class="work-grid">
+        <a class="work-card reveal" href="https://www.zinovations.com" target="_blank" rel="noopener" style="--d:0ms">
+          <div class="work-shot"><img src="assets/work/zinovations.webp" alt="Homepage preview of the Zinovations Medical Spa website, designed by Gilly Digital" width="960" height="467" loading="lazy" decoding="async"></div>
+          <div class="work-meta"><div class="work-name">Zinovations Medical Spa</div><div class="work-sub">Luxury medical spa · Milton, GA</div><div class="work-link">zinovations.com <span aria-hidden="true">↗</span></div></div>
+        </a>
+        <a class="work-card reveal" href="https://www.thewaxingspotga.com" target="_blank" rel="noopener" style="--d:80ms">
+          <div class="work-shot"><img src="assets/work/waxing.webp" alt="Homepage preview of the The Waxing Spot GA website, designed by Gilly Digital" width="960" height="467" loading="lazy" decoding="async"></div>
+          <div class="work-meta"><div class="work-name">The Waxing Spot GA</div><div class="work-sub">Beauty & waxing studio · Buford, GA</div><div class="work-link">thewaxingspotga.com <span aria-hidden="true">↗</span></div></div>
+        </a>
+        <a class="work-card reveal" href="https://www.dshardwoodfloorsinc.com" target="_blank" rel="noopener" style="--d:160ms">
+          <div class="work-shot"><img src="assets/work/dsfloors.webp" alt="Homepage preview of the DS Hardwood Floors website, designed by Gilly Digital" width="960" height="467" loading="lazy" decoding="async"></div>
+          <div class="work-meta"><div class="work-name">DS Hardwood Floors</div><div class="work-sub">Flooring contractor · Atlanta, GA</div><div class="work-link">dshardwoodfloorsinc.com <span aria-hidden="true">↗</span></div></div>
+        </a>
+        <a class="work-card reveal" href="https://www.tcstilesolution.com" target="_blank" rel="noopener" style="--d:0ms">
+          <div class="work-shot"><img src="assets/work/tcs.webp" alt="Homepage preview of the TCS Tile Company website, designed by Gilly Digital" width="960" height="467" loading="lazy" decoding="async"></div>
+          <div class="work-meta"><div class="work-name">TCS Tile Company</div><div class="work-sub">Tile installation · Atlanta, GA</div><div class="work-link">tcstilesolution.com <span aria-hidden="true">↗</span></div></div>
+        </a>
+        <a class="work-card reveal" href="https://www.riosucree.com.br" target="_blank" rel="noopener" style="--d:80ms">
+          <div class="work-shot"><img src="assets/work/rio.webp" alt="Homepage preview of the Rio Sucrée website, designed by Gilly Digital" width="960" height="467" loading="lazy" decoding="async"></div>
+          <div class="work-meta"><div class="work-name">Rio Sucrée</div><div class="work-sub">Bakery & confectionery · Rio de Janeiro</div><div class="work-link">riosucree.com.br <span aria-hidden="true">↗</span></div></div>
+        </a>
+        <a class="work-card reveal" href="https://www.m9sports.com.br" target="_blank" rel="noopener" style="--d:160ms">
+          <div class="work-shot"><img src="assets/work/m9.webp" alt="Homepage preview of the M9 Sports website, designed by Gilly Digital" width="960" height="467" loading="lazy" decoding="async"></div>
+          <div class="work-meta"><div class="work-name">M9 Sports</div><div class="work-sub">Football agency · Brazil</div><div class="work-link">m9sports.com.br <span aria-hidden="true">↗</span></div></div>
+        </a>
+        <a class="work-card reveal" href="https://www.disesporte.com.br" target="_blank" rel="noopener" style="--d:0ms">
+          <div class="work-shot"><img src="assets/work/disesporte.webp" alt="Homepage preview of the Dis Esportes website, designed by Gilly Digital" width="960" height="467" loading="lazy" decoding="async"></div>
+          <div class="work-meta"><div class="work-name">Dis Esportes</div><div class="work-sub">Sports management · Brazil</div><div class="work-link">disesporte.com.br <span aria-hidden="true">↗</span></div></div>
+        </a>
+        <a class="work-card reveal" href="https://www.gutifootball.com" target="_blank" rel="noopener" style="--d:80ms">
+          <div class="work-shot"><img src="assets/work/gutifootball.webp" alt="Homepage preview of the Guti Football website, designed by Gilly Digital" width="960" height="467" loading="lazy" decoding="async"></div>
+          <div class="work-meta"><div class="work-name">Guti Football</div><div class="work-sub">Sports management · Brazil</div><div class="work-link">gutifootball.com <span aria-hidden="true">↗</span></div></div>
+        </a>
+        <a class="work-card reveal" href="https://www.lucksports.com.br" target="_blank" rel="noopener" style="--d:160ms">
+          <div class="work-shot"><img src="assets/work/lucksports.webp" alt="Homepage preview of the Luck Sports website, designed by Gilly Digital" width="960" height="467" loading="lazy" decoding="async"></div>
+          <div class="work-meta"><div class="work-name">Luck Sports</div><div class="work-sub">Sports management · Brazil</div><div class="work-link">lucksports.com.br <span aria-hidden="true">↗</span></div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+<!-- ======== RECOMMENDATIONS ======== -->
   <section class="recommendations" id="recommendations">
     <div style="max-width:1200px;margin:0 auto;width:100%;">
       <div class="section-label gsap-fade">Recommendations</div>
